@@ -1,3 +1,9 @@
+deepin-desktop-environment (2026.11.30) unstable; urgency=medium
+
+  * add uos-ste.
+
+ -- lichenggang <lichenggang@deepin.org>  Mon, 30 Nov 2026 17:12:29 +0800
+
 deepin-desktop-environment (2026.09.02) unstable; urgency=medium
 
   * add systemd-resolved
