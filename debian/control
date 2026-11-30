@@ -163,7 +163,9 @@ Depends: dpkg-dev,
          xz-utils,
          zip,
          ethtool,
-		 rnnoise-plugin-ladspa,
+	 rnnoise-plugin-ladspa,
+	 uos-ste-eventd [!riscv64],
+	 uos-ste-resourced [!riscv64],
          ${misc:Depends},
 Recommends: aptitude,
             hostapd,
@@ -281,7 +283,6 @@ Depends: cups,
          ${misc:Depends},
 Recommends: cups,
             ttf-deepin-opensymbol,
-            uos-ste-resourced [!riscv64],
 Description: Deepin New Desktop Environment - Next
  This is a dde package depends Deepin New Desktop Envrionment.
  .
