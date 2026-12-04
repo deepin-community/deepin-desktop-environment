@@ -1,3 +1,15 @@
+deepin-desktop-environment (2026.12.04) unstable; urgency=medium
+
+  * remove useless deepin-desktop-environment-extras.postinst
+    - locale generation is already handled by deepin-installer and the
+      locales package, and dde-api generates locales on demand
+    - the stale hardcoded locale list would re-enable 35 locales and
+      rebuild the whole locale archive on every package upgrade
+    - set_repos() was a v23 -> v25 upgrade workaround and is a no-op on
+      deepin 25, whose sources.list already contains the crimson suite
+
+ -- lichenggang <lichenggang@uniontech.com>  Fri, 04 Dec 2026 11:27:23 +0800
+
 deepin-desktop-environment (2026.11.30) unstable; urgency=medium
 
   * add uos-ste.
